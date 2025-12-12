@@ -51,6 +51,20 @@ python manage.py migrate
 python manage.py runserver
 ```
 
+## Запуск через Docker
+
+1. Сборка образа:
+```bash
+docker build -t stocks_products .
+```
+
+2. Запуск контейнера:
+```bash
+docker run -d -p 8000:8000 --name stocks_products_app stocks_products
+```
+
+Сервер будет доступен по адресу `http://localhost:8000`.
+
 ## API Endpoints
 
 - `GET /api/v1/products/` - получение списка всех продуктов
